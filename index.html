@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Author</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="dashboard">
+
+        <div class="sidebar">
+            <h2>Library</h2>
+            <nav>
+                <a>Dashboard</a>
+                <a>Books</a>
+                <a>Authors</a>
+            </nav>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>Library Dashboard</h1>
+            </header>
+
+            <section id="books">
+                <h2>Books</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Year</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <!-- <div class="main-task">
+                        <div class="task_container"></div>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td>
+                            <button class="edit editBtn btn">🖋Edit</button>
+                            <button class="edit deleteBtn btn">🚮Delete</button>
+                        </td>
+                    </div> -->
+                    <tbody id="booksTable"></tbody>
+                </table>
+            </section>
+
+            <div id="addbook">
+                <h2>Add a Book</h2>
+                <form id="bookinput">
+                    <label>Book Title</label>
+                    <input type="text" id="bookTitle" required />
+
+                    <label>Author</label>
+                    <input type="text" id="bookAuthor" required />
+
+                    <label>Year</label>
+                    <input type="text" id="bookYear" required />
+
+                    <button type="submit" class="addbtn btn">Add Book</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

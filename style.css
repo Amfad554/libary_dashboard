@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: powderblue;
+    display: flex;
+    min-height: 100vh;
+}
+
+.dashboard {
+    display: flex;
+    width: 100%;
+}
+
+.sidebar {
+    width: 220px;
+    background: #1e293bca;
+    color: #fff;
+    padding: 1.5rem;
+}
+
+.sidebar h2 {
+    margin-bottom: 1rem;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 0.5rem 0;
+    transition: ease-in-out 0.5s;
+    scale: 1.1;
+}
+
+.sidebar nav a:hover {
+    color: #fff;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+header h1 {
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+    background: #fff;
+    opacity: 0.9;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background: #1e293bca;
+    color: #fff;
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+tr:hover td {
+    background: #f1f5f9;
+}
+.btn, .editbtn, .deletebtn {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.addbtn {
+    background: #2563eb;
+    color: #fff;
+}
+
+.editBtn {
+    background: #f59e0b;
+    color: #fff;
+}
+
+.deleteBtn {
+    background: red;
+    color: #fff;
+}
+
+form {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+form label {
+    display: block;
+    margin-top: 1rem;
+}
+
+form input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form button {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+#bookinput {
+    width: 600px;
+    background: #1e293bca;
+    color: white;
+}
+.main-task{
+    text-decoration: line-through;
+}
+.task_container{
+    text-decoration: line-through;
+}

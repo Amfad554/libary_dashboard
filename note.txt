@@ -1,0 +1,29 @@
+// Grab the form where we type new books
+const form = document.querySelector("#bookinput");
+
+// Grab the input box for the book title
+const titleInput = document.querySelector("#bookTitle");
+
+// Grab the input box for the book author
+const authorInput = document.querySelector("#bookAuthor");
+
+// Grab the input box for the book year
+const yearInput = document.querySelector("#bookYear");
+
+// Grab the table body where we will list all books
+const tableBody = document.querySelector("#booksTable");
+
+// Make a <p> element to show success/error messages
+const message = document.createElement("p");
+message.style.margin = "1rem 0"; // add some spacing
+message.style.fontWeight = "bold"; // make it bold
+form.parentElement.insertBefore(message, form); // place it above the form
+
+// Function to show messages
+function showMessage(text, color = "green") {
+  message.textContent = text; // set the text
+  message.style.color = color; // set the color (green or red)
+  setTimeout(() => (message.textContent = ""), 4000); // clear after 4s
+}
+
+// This variable keeps track if we are editing an ex
